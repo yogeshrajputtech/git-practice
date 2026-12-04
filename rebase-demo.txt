@@ -1,1 +1,2 @@
 Rebase demo - initial setup
+Rebase demo - add configuration
